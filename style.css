@@ -1,0 +1,124 @@
+/* ===== 🌌 FULL GALAXY BACKGROUND ===== */
+body {
+  margin: 0;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color: white;
+
+  background: url("canva-colorful-illustration-galaxy-desktop-wallpaper-XY3nugZSkII.jpg") no-repeat center center fixed;
+  background-size: cover;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Dark overlay for readability */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.7);
+  z-index: -1;
+}
+
+/* ===== 🌠 Title Styling ===== */
+h2 {
+  font-size: 32px;
+  margin-bottom: 25px;
+  text-shadow: 0 0 15px cyan, 0 0 30px blue;
+  letter-spacing: 2px;
+}
+
+/* ===== 🚀 Form Styling ===== */
+input {
+  width: 300px;
+  max-width: 90%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.3);
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(10px);
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+/* Glow effect on focus */
+input:focus {
+  border: 1px solid cyan;
+  box-shadow: 0 0 12px cyan;
+}
+
+/* ===== 💫 Button Styling ===== */
+button {
+  padding: 12px 35px;
+  margin-top: 15px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(45deg, #00c6ff, #0072ff);
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s ease;
+  letter-spacing: 1px;
+}
+
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 20px cyan;
+}
+
+/* ===== 🌟 Result Message ===== */
+#result {
+  margin-top: 15px;
+  font-weight: bold;
+  text-shadow: 0 0 5px white;
+}
+
+/* ===== 🌌 Table Styling ===== */
+table {
+  width: 90%;
+  max-width: 900px;
+  margin-top: 40px;
+  border-collapse: collapse;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 0 30px rgba(0,255,255,0.2);
+}
+
+/* Table Header */
+th {
+  background: linear-gradient(45deg, #ff512f, #dd2476);
+  padding: 15px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 13px;
+}
+
+/* Table Cells */
+td {
+  padding: 12px;
+  text-align: center;
+  border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Hover Effect */
+tr:hover {
+  background: rgba(0, 255, 255, 0.12);
+  transition: 0.3s;
+}
+
+/* ===== ✨ Smooth Fade Animation ===== */
+h2, input, button, table {
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
